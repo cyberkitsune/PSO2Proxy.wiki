@@ -17,3 +17,5 @@ PublicKeyPath:SEGAKey.blob
 
 
 Simply upload SEGAKey.blob to your proxy server in the keys folder, use the command described in the README.md to convert it to a .pem and rename it to just SEGAKey.pem and you should be good!
+
+Remember to remove the lines after you get the blob

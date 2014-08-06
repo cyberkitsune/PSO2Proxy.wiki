@@ -7,7 +7,8 @@ You can use the provided RSAKeyDumper.dll provided in the tools folder, to use i
 
 After you start the game, if everything works right, it should create 4 files with the name SEGAKey#.blob, where # is between 0 and 3. Simply upload SEGAKey0.blob to your proxy server in the keys folder, use the command described in the README.md to convert it to a .pem and rename it to just SEGAKey.pem and you should be good!
 
-**Note to PSO2Tweaker Users** to use this with PSO2Tweaker, enable the Item Translation patch and open up or create a file named translation.cfg in the pso2_bin folder, add two lines
+## Note to PSO2Tweaker Users
+To use this with PSO2Tweaker, enable the Item Translation patch and open up or create a file named translation.cfg in the pso2_bin folder, add two lines
 
 ````
 PublicKeyDump:1

@@ -20,7 +20,7 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 
 If your issue is still not resolved, contact us on IRC and we can try and work out your issue.
 ### Connection timed out when trying to connect
-If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. If you're using PSO2Tweaker, make sure the Item Translation is ON. Otherwise contact us on IRC and we can troubleshoot your DLL.
+If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. If you're using PSO2Tweaker, make sure the Item Translation is ON. Also make sure your PSO2 installation is up to date. Otherwise contact us on IRC and we can troubleshoot your DLL.
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and step 3 of the error 249 troubleshooting.
 ## Creating a PSO2Proxy Server

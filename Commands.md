@@ -31,5 +31,5 @@
 
 `!op <SEGA ID>` - Makes <SEGA ID> a proxy admin.
 
-`!deop <SEGA ID>` - Removes proxy admin rights from <SEGA ID>.
+`!deop <SEGA ID>` - Removes proxy admin rights from <SEGA ID> .
 

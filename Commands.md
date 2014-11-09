@@ -14,7 +14,7 @@
 
 `!gmode` - Changes which PSO2 chat channel inter-proxy chat displays inside.
 
-`!gprefix {col}` - Changes the colour of Global chat text. {col} refers to PSO2's colour codes which can be [found here](http://ohpso2.wikia.com/wiki/Chat_Commands#Text_Color).
+`!gprefix {col}` - Changes the colour of inter-proxy chat text. {col} refers to PSO2's colour codes which can be [found here](http://ohpso2.wikia.com/wiki/Chat_Commands#Text_Color).
 
 `!eqnotice` - Toggles between EQ Notices being shown or not.
 

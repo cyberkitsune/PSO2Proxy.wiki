@@ -21,15 +21,15 @@
 ## Admins
 `!clients` - Displays information on all connected users.
 
-`!kick <id/sid> <value>` - Kicks the user with player id or SEGA id of <value> specified by the second argument.
+`!kick <id/sid> <value>` - Kicks the user with player id or SEGA id of '<value>' specified by the second argument.
 
-`!ban <id/sid> <value>` - Kicks and bans the user with player id or SEGA id of <value> specified by the second argument. You can only ban player IDs that are currently online.
+`!ban <id/sid> <value>` - Kicks and bans the user with player id or SEGA id of '<value>' specified by the second argument. You can only ban player IDs that are currently online.
 
 `!listbans` - Displays the list of banned users.
 
-`!unban <SEGA ID>` - Removes <SEGA ID> from the ban list.
+`!unban <SEGA ID>` - Removes '<SEGA ID>' from the ban list.
 
-`!op <SEGA ID>` - Makes <SEGA ID> a proxy admin.
+`!op <SEGA ID>` - Makes '<SEGA ID>' a proxy admin.
 
-`!deop <SEGA ID>` - Removes proxy admin rights from <SEGA ID> .
+`!deop <SEGA ID>` - Removes proxy admin rights from '<SEGA ID>'.
 

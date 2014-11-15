@@ -21,6 +21,8 @@
 ## Admins
 `!clients` - Displays information on all connected users.
 
+`!globalmsg <Message>` - Sends a proxy system message to all users connected.
+
 `!kick <id/sid> <value>` - Kicks the user with player id or SEGA id of `<value>` specified by the second argument.
 
 `!ban <id/sid> <value>` - Kicks and bans the user with player id or SEGA id of `<value>` specified by the second argument. You can only ban player IDs that are currently online.

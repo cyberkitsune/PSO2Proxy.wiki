@@ -2,11 +2,11 @@
 (For public proxy server users all commands begin with !)
 ***
 ## All users
-`!help` - List commands in game
+`!help` - List commands in game.
 
-`!count` - Returns the number of people currently on your proxy
+`!count` - Returns the number of people currently connected to the proxy.
 
-`!g <Message>` - Sends `<Message>` to the global inter-proxy chat channel
+`!g <Message>` - Sends `<Message>` to the global inter-proxy chat channel.
 
 `!goff` - Disables and mutes the inter-proxy chat channel for you.
 

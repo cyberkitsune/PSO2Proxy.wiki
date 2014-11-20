@@ -24,9 +24,9 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 
 2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then reboot. If that does not resolve your issue, try step 3.
 
-3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must ajust your system MTU to compensate, to check if this applies to you, use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/)
+3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you, use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/)
 
-If your issue is still not resolved, contact us on IRC and we can try and work out your issue.
+If your issue is still not resolved, contact us on IRC and we can attempt to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
 
 ### Connection timed out when trying to connect
 If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. If you're using PSO2Tweaker, make sure the Item Translation is ON. Also make sure your PSO2 installation is up to date. Otherwise contact us on IRC and we can troubleshoot your DLL.

@@ -1,5 +1,11 @@
 # PSO2Proxy Troubleshooting
 ## Connecting to PSO2Proxy / Setting up the client
+### Incompatible Applications
+There are a few applications that are known to be incompatible with the proxy, these are:
+* AVG Antivirus - Known to cause Gameguard errors. Try adding the entire PSO2 folder to exceptions, or disable AVG while playing.
+* Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
+* Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
+
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 

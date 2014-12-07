@@ -9,7 +9,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 
-1. If you use any antivirus or application that HOOKS into a program (antivirus, gaming software, etc.), disable the software and try launching the game again. If you can, try running JUST PSO2 with nothing else running in the background to rule out any other software.
+1. If you use any application that HOOKS into a program (antivirus, gaming software, etc.), disable the software and try launching the game again. If you can, try running JUST PSO2 with nothing else running in the background to rule out any other software.
 
 2. Try to use the "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting or follow this [/r/pso2 wiki guide](http://www.reddit.com/r/PSO2/wiki/gameguard).
 
@@ -29,8 +29,8 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 If your issue is still not resolved, contact us on IRC and we can attempt to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
 
 ### Connection timed out when trying to connect
-If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. If you're using PSO2Tweaker, make sure the Item Translation is ON. Also make sure your PSO2 installation is up to date. Otherwise contact us on IRC and we can troubleshoot your DLL.
+If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs when your PSO2 installation is out of date or corrupt. If you are sure your game version is up to date, then contact us on IRC and we can troubleshoot your DLL.
 
-If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and step 3 of the error 249 troubleshooting.
+If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
 ## Creating a PSO2Proxy Server
 `TODO`

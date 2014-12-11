@@ -7,7 +7,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interfere with the proxy DLL. Try disabling, closing, or uninstalling these applications.
 
-If you are unsure, stop by IRC and we can identify the possible application.
+If you are unsure, stop by [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can identify the possible application.
 
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
@@ -18,7 +18,7 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 
 3. Try launching PSO2 without the proxy DLL. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
 
-4. If you try and resolve a GameGuard related error and nothing works, delete all of your .erl files from the GameGuard folder in pso2_bin, run the game to trigger your issue again, then zip up the newly created .erl files and send them to CyberKitsune either in IRC, Reddit, or via e-mail to further diagnose the issue.
+4. If you try and resolve a GameGuard related error and nothing works, delete all of your .erl files from the GameGuard folder in pso2_bin, run the game to trigger your issue again, then zip up the newly created .erl files and send them to CyberKitsune either in [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic), Reddit, or via e-mail to further diagnose the issue.
 
 ### Ships show as 'Unknown' and / or Error 249
 This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working for one reason or another. Here are some steps you can take to troubleshoot:
@@ -29,10 +29,10 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 
 3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you, use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/)
 
-If your issue is still not resolved, contact us on IRC and we can attempt one of our hacks to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
+If your issue is still not resolved, contact us on [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can attempt one of our hacks to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
 
 ### Connection timed out when trying to connect
-If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs when your PSO2 installation is out of date or corrupt. If you are sure your game version is up to date, then contact us on IRC and we can troubleshoot your DLL.
+If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs when your PSO2 installation is out of date or corrupt. If you are sure your game version is up to date, then contact us on [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can troubleshoot your DLL.
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
 ## Creating a PSO2Proxy Server

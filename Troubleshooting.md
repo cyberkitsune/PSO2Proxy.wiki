@@ -6,6 +6,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 * Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interfere with the proxy DLL. Try disabling, closing, or uninstalling these applications.
+
 If you are unsure, stop by IRC and we can identify the possible application.
 
 ### GameGuard asks for error report or any NP Error

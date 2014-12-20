@@ -47,7 +47,7 @@ Including the In-game commands, there are also some commands that can only be us
 `reloadloginmessage` - This will reload the `loginmessage.config.yml` file if you have made changes.
 
 `irc <command>` - This command allows you to control the IRC bot for GlobalChat. Usage examples:
-*`irc JOIN #pso2proxygchat`
-*`irc PRIVMSG #pso2proxygchat :Test`
-*`irc PART #pso2proxygchat`
-*`irc NICK NewNick`
+* `irc JOIN #pso2proxygchat`
+* `irc PRIVMSG #pso2proxygchat :Test`
+* `irc PART #pso2proxygchat`
+* `irc NICK NewNick`

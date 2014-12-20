@@ -35,3 +35,19 @@
 
 `!deop <SEGA ID>` - Removes proxy admin rights from `<SEGA ID>`.
 
+# Proxy Console commands
+Including the In-game commands, there are also some commands that can only be used in the Console.
+
+`reloadplugin <Plugin_File_Name.py>` - Reloads the specified plugin.
+
+`reloadbans` - This will reload the `pso2proxy.bans.json` file if you have made manual changes.
+
+`reloadblocknames` - This will reload the `blocknames.resources.json` file if you have made changes.
+
+`reloadloginmessage` - This will reload the `loginmessage.config.yml` file if you have made changes.
+
+`irc <command>` - This command allows you to control the IRC bot for GlobalChat. Usage examples:
+*`irc JOIN #pso2proxygchat`
+*`irc PRIVMSG #pso2proxygchat :Test`
+*`irc PART #pso2proxygchat`
+*`irc NICK NewNick`

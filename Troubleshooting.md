@@ -8,7 +8,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 
 If you are unsure, stop by [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can identify the possible application.
 
-## Connecting to PSO2Proxy / Setting up the client
+## Client Setup and Connection Troubleshooting
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 
@@ -38,7 +38,7 @@ If the error happens after "Authenticating SEGA ID" shows up and takes a while, 
 
 ##PSO2 Tweaker Configuration Errors
 `WIP`
-###ERROR - Could not find file 'C:\Windows\system32\drivers\etc\hosts'
+###ERROR - Could not find file '...\drivers\etc\hosts'
 
 ## Creating a PSO2Proxy Server
 `TODO`

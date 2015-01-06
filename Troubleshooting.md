@@ -37,6 +37,8 @@ If this error happens before you see "Authenticating SEGA ID", the RSA injector 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
 
 ##PSO2 Tweaker Configuration Errors
-`TODO`
+`WIP`
+###ERROR - Could not find file 'C:\Windows\system32\drivers\etc\hosts'
+
 ## Creating a PSO2Proxy Server
 `TODO`

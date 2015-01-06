@@ -1,5 +1,4 @@
 # PSO2Proxy Troubleshooting
-## Connecting to PSO2Proxy / Setting up the client
 ### Incompatible Applications
 There are a few applications that are known to be incompatible with the proxy, these are:
 * AVG Antivirus - Known to cause Gameguard errors. Try adding the entire PSO2 folder to exceptions, or disable AVG while playing.
@@ -9,6 +8,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 
 If you are unsure, stop by [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can identify the possible application.
 
+## Connecting to PSO2Proxy / Setting up the client
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 
@@ -35,5 +35,8 @@ If your issue is still not resolved, contact us on [IRC](http://widget.mibbit.co
 If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs when your PSO2 installation is out of date or corrupt. If you are sure your game version is up to date, then contact us on [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can troubleshoot your DLL.
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
+
+##PSO2 Tweaker Configuration Errors
+`TODO`
 ## Creating a PSO2Proxy Server
 `TODO`

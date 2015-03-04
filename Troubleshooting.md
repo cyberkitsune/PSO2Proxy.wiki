@@ -5,7 +5,7 @@ There are a few applications that are known to be incompatible with the proxy, t
 * Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
 * Webroot Antivirus - Blocks hosts file modifications. The option "Prevent any program from modifying the HOSTS file" can be disabled in Settings > Shields.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
-* Certain Razer Applications - Some Razer applications come with a DLL that interfere with the proxy DLL. Try disabling, closing, or uninstalling these applications.
+* Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
 
 If you are unsure, stop by [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can identify the possible application.
 

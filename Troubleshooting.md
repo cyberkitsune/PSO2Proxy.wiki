@@ -37,5 +37,8 @@ If this error happens before you see "Authenticating SEGA ID", the RSA injector 
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
 
-## Creating a PSO2Proxy Server
+## Server Setup and Troubleshooting
+### `exceptions.UnicodeEncodeError: 'ascii' codec can't encode characters in position...`
+`UnicodeEncodeError` usually occurs when your Server or SSH client/terminal does not have UTF-8 support. See [here](https://github.com/cyberkitsune/PSO2Proxy#change-system-locale) to change your locale on a Debian based system, or [here](http://thegreyblog.blogspot.co.uk/2009/08/configuring-putty-to-use-utf-8.html) for PuTTY configuration.
+
 To Do

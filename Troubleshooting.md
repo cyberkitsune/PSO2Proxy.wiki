@@ -1,4 +1,5 @@
 # PSO2Proxy Troubleshooting
+This Wiki page has troubleshooting instructions for both [Client](#client-setup-and-connection-troubleshooting) and [Server](#server-setup-and-troubleshooting) setup.
 ### Incompatible Applications
 There are a few applications that are known to be incompatible with the proxy, these are:
 * AVG Antivirus - Known to cause Gameguard errors. Try adding the entire PSO2 folder to exceptions, or disable AVG while playing.

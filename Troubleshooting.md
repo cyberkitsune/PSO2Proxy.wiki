@@ -26,7 +26,7 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 ### Ships show as 'Unknown' and / or Error 249
 This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working for one reason or another. Here are some steps you can take to troubleshoot:
 
-1. In command prompt, run `ping linode.cyberkitsune.net` and then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
+1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
 
 2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then reboot. If that does not resolve your issue, try step 3.
 

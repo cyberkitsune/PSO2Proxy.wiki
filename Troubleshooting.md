@@ -38,7 +38,8 @@ If your issue is still not resolved, contact us on [IRC](http://widget.mibbit.co
 If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs due to two main reasons: 
 * Your PSO2 installation is out of date or corrupt. Try using your preferred launcher to check for updates then try the game again.
 * An [incompatible Application](#incompatible-applications) is interfering with the RSA Injector.
-If you are sure your game version is up to date and you do not have any of the [incompatible Application]s(#incompatible-applications) listed, then contact us on [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can troubleshoot your DLL.
+
+If you are sure your game version is up to date and you do not have any of the [incompatible Applications](#incompatible-applications) listed, then contact us on [IRC](http://widget.mibbit.com/?server=irc.badnik.net&channel=%23PSO2Proxypublic) and we can troubleshoot your DLL.
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
 

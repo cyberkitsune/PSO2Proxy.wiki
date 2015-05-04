@@ -32,9 +32,11 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 
 1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
 
-2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then reboot. If that does not resolve your issue, try step 3.
+2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then reboot.
 
-3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you, use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/)
+3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you, either: 
+* Use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/), or
+* Use the command `ping google.com -f -l 1472` in a Command Prompt window. If the message `Packet needs to be fragmented but DF set` appears then you must [adjust your MTU](http://www.sevenforums.com/tutorials/94721-mtu-limit-test-change-your-connections-mtu-limit.html).
 
 If your issue is still not resolved, contact us on [IRC](#irc-support) and we can attempt one of our hacks to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
 

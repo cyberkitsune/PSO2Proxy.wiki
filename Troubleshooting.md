@@ -45,7 +45,10 @@ If this error happens before you see "Authenticating SEGA ID", the RSA injector 
 
 If you are sure your game version is up to date and you do not have any of the [incompatible Applications](#incompatible-applications) listed, then contact us on [IRC](#irc-support) and we can troubleshoot your DLL.
 
-If the error happens after "Authenticating SEGA ID" shows up and takes a while, check that GameGuard is working, and try step 3 of the error 249 troubleshooting.
+If the error happens after "Authenticating SEGA ID" shows up and takes a while: 
+* Check that GameGuard is working properly. The "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting can help with this. 
+* Try step 2 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting.
+* Try step 3 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting.
 
 ## Server Setup and Troubleshooting
 ### `exceptions.UnicodeEncodeError: 'ascii' codec can't encode characters in position...`

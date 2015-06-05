@@ -34,8 +34,9 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 
 2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then reboot.
 
-3. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you, either: 
-> Use this web based network diagnostic tool: [http://netalyzr.icsi.berkeley.edu/](http://netalyzr.icsi.berkeley.edu/), or
+3. Flush your DNS Cache to ensure the DNS information is valid. Simply open command prompt as administrator and run 'ipconfig /flushdns'.
+
+4. In some cases, some DSL ISPs have a packet overhead on top of their MTU and you must adjust your system MTU to compensate, to check if this applies to you: 
 > Use the command `ping google.com -f -l 1472` in a Command Prompt window. If the message `Packet needs to be fragmented but DF set` appears then you must [adjust your MTU](http://www.sevenforums.com/tutorials/94721-mtu-limit-test-change-your-connections-mtu-limit.html).
 
 If your issue is still not resolved, contact us on [IRC](#irc-support) and we can attempt one of our hacks to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.

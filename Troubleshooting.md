@@ -14,6 +14,7 @@ There are a few applications that are known to be incompatible with the proxy on
 * Kaspersky Antivirus - Known to block hosts file modifications. Exiting the Application then modifying the hosts file should fix this. Remember to start the Application after.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
+*MSI Afterburner - Make sure you disable the On-Screen Display (OSD) and close the Application before playing.
 
 ## Client Setup and Connection Troubleshooting
 ### GameGuard asks for error report or any NP Error

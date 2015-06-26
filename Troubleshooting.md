@@ -52,8 +52,8 @@ If you are sure your game version is up to date and you do not have any of the [
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while: 
 * Check that GameGuard is working properly. The "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting can help with this. 
-* Try step 2 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting.
-* Try step 3 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting.
+* Try step 2 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting, reset Winsock TCP Stack.
+* Try step 3 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting, adjust your MTU.
 
 ## Server Setup and Troubleshooting
 ### `exceptions.UnicodeEncodeError: 'ascii' codec can't encode characters in position...`

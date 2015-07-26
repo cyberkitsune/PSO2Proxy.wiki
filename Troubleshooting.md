@@ -2,7 +2,7 @@
 This Wiki page has troubleshooting instructions for both [Client](#client-setup-and-connection-troubleshooting) and [Server](#server-setup-and-troubleshooting) setup.
 
 ### Please Note
-PSO2Proxy is for the Japanese version of PSO2 only. The proxy will not work for the SEA version in its current form, and the public proxy is only for connecting to PSO2 JP.
+PSO2Proxy is for the Japanese version of PSO2 only. The proxy will not work for the SEA version (from PlayPark) in its current form, and the public proxy is only for connecting to PSO2 JP.
 
 ### IRC Support
 If you have followed the steps for your specific issue and have been unable to fix it then please join our IRC Support Room using:

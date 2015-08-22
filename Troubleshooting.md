@@ -17,6 +17,7 @@ There are a few applications that are known to be incompatible with the proxy on
 * Kaspersky Antivirus - Known to block hosts file modifications. Exiting the Application then modifying the hosts file should fix this. Remember to start the Application after.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
+* Tunngle - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * MSI Afterburner - Make sure you disable the On-Screen Display (OSD) and close the Application before playing.
 
 ## Client Setup and Connection Troubleshooting
@@ -32,7 +33,7 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 4. If you try and resolve a GameGuard related error and nothing works, delete all of your .erl files from the GameGuard folder in pso2_bin, run the game to trigger your issue again, then zip up the newly created .erl files and send them to CyberKitsune either in [IRC](#irc-support), Reddit, or via e-mail to further diagnose the issue.
 
 ### Ships show as 'Unknown' and / or Error 249
-This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working for one reason or another. Here are some steps you can take to troubleshoot:
+This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working or you are using a VPN program (e.g. Softether) which is causing connection issues. Here are some steps you can take to troubleshoot:
 
 1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
 

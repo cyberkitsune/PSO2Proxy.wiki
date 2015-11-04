@@ -28,7 +28,7 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 
 2. Try to use the "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting or follow this [/r/pso2 wiki guide](http://www.reddit.com/r/PSO2/wiki/gameguard).
 
-3. Try launching PSO2 without the proxy DLL. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
+3. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
 
 4. If you try and resolve a GameGuard related error and nothing works, delete all of your .erl files from the GameGuard folder in pso2_bin, run the game to trigger your issue again, then zip up the newly created .erl files and send them to CyberKitsune either in [IRC](#irc-support), Reddit, or via e-mail to further diagnose the issue.
 

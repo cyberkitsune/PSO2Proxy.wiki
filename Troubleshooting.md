@@ -15,6 +15,7 @@ There are a few applications that are known to be incompatible with the proxy on
 * Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
 * Webroot Antivirus - Blocks hosts file modifications. The option "Prevent any program from modifying the HOSTS file" can be disabled in Settings > Shields.
 * Kaspersky Antivirus - Known to block hosts file modifications. Exiting the Application then modifying the hosts file should fix this. Remember to start the Application after.
+* Panda Antivirus - Causes GameGuard issues (NP0/NP1002). Adding the 'pso2_bin' folder to exceptions should fix this.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
 * Tunngle - Causes a timeout when attempting to connect. Close or uninstall this application before playing.

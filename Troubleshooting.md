@@ -10,7 +10,7 @@ If you have followed the steps for your specific issue and have been unable to f
 * A Native IRC Client; Server/Host: "irc.badnik.net", Channel: "#pso2proxypublic"
 
 ### Incompatible Applications
-There are a few applications that are known to be incompatible with the proxy on the client-side, these are:
+Always remember to disable your antivirus or add the 'pso2_bin' folder as an exception while troubleshooting any issue. We are aware of a few applications that are known to be incompatible with the proxy on the client-side, these are:
 * AVG Antivirus - Known to cause Gameguard errors. Try adding the entire PSO2 folder to exceptions, or disable AVG while playing.
 * Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
 * Webroot Antivirus - Blocks hosts file modifications. The option "Prevent any program from modifying the HOSTS file" can be disabled in Settings > Shields.

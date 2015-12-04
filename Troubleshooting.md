@@ -2,7 +2,8 @@
 This Wiki page has troubleshooting instructions for both [Client](#client-setup-and-connection-troubleshooting) and [Server](#server-setup-and-troubleshooting) setup.
 
 ### Please Note
-PSO2Proxy is for the Japanese version of PSO2 only. The proxy will not work for the SEA version (from PlayPark) in its current form, and the public proxy is only for connecting to PSO2 JP.
+* PSO2Proxy is for the Japanese version of PSO2 only. The proxy will not work for the SEA version (from PlayPark) in its current form, and the public proxy is only for connecting to PSO2 JP.
+* PSO2Proxy will only work with the Tweaker. The manual method is no longer working and you will not be able to login.
 
 ### IRC Support
 If you have followed the steps for your specific issue and have been unable to fix it then please join our IRC Support Room using:
@@ -25,13 +26,13 @@ Always remember to disable your antivirus or add the 'pso2_bin' folder as an exc
 ### GameGuard asks for error report or any NP Error
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 
-1. If you use any application that HOOKS into a program (antivirus, gaming software, etc.), disable the software and try launching the game again. If you can, try running JUST PSO2 with nothing else running in the background to rule out any other software.
+1. Delete the "Plugins" folder and "pso2h.dll" from "pso2_bin". This will cause the Tweaker to download the latest injector when opened. Make sure that the "PSO2Proxy" plugin is enabled in the Tweaker before starting the game. If you do not see this plugin then your Antivirus may have deleted it.
 
-2. Try to use the "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting or follow this [/r/pso2 wiki guide](http://www.reddit.com/r/PSO2/wiki/gameguard).
+2. If you use any application that HOOKS into a program (antivirus, FRAPS, SweetFX, MSI Afterburner, etc.), disable the software and try launching the game again. If you can, try running JUST PSO2 with nothing else running in the background to rule out any other software.
 
-3. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
+3. Try to use the "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting or follow this [/r/pso2 wiki guide](http://www.reddit.com/r/PSO2/wiki/gameguard).
 
-4. If you try and resolve a GameGuard related error and nothing works, delete all of your .erl files from the GameGuard folder in pso2_bin, run the game to trigger your issue again, then zip up the newly created .erl files and send them to CyberKitsune either in [IRC](#irc-support), Reddit, or via e-mail to further diagnose the issue.
+4. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
 
 ### Ships show as 'Unknown' and / or Error 249
 This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working or you are using a VPN program (e.g. Softether) which is causing connection issues. Here are some steps you can take to troubleshoot:
@@ -46,14 +47,14 @@ This error happens when PSO2 can't connect to any ship to query it. Usually this
 If your issue is still not resolved, contact us on [IRC](#irc-support) and we can attempt one of our hacks to fix it. If you have done the network diagnostic test then give the URL to whoever is helping you.
 
 ### Connection timed out when trying to connect
-If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs due to two main reasons: 
-* Your PSO2 installation is out of date or corrupt. Try using your preferred launcher to check for updates then try the game again.
+If this error happens before you see "Authenticating SEGA ID", the RSA injector is off or has failed. This usually occurs due to three main reasons: 
+* Your PSO2 installation is out of date or corrupt. Try using the "Check for PSO2 Updates" Old Method in the Tweaker before launching again.
 * An [incompatible Application](#incompatible-applications) is interfering with the RSA Injector.
+* You do not have the latest version of the PSO2Proxy DLL or it is not enabled. Delete the "Plugins" folder and "pso2h.dll" from "pso2_bin". This will cause the Tweaker to download the latest plugin files when opened. Make sure that the "PSO2Proxy" plugin is enabled in the Tweaker before starting the game. If you do not see this plugin then your Antivirus may have deleted it.
 
-If you are sure your game version is up to date and you do not have any of the [incompatible Applications](#incompatible-applications) listed, then contact us on [IRC](#irc-support) and we can troubleshoot your DLL.
+If you are sure your game version is up to date and you do not have any of the [incompatible Applications](#incompatible-applications) listed, then contact us on [IRC](#irc-support) and we can troubleshoot your issue.
 
 If the error happens after "Authenticating SEGA ID" shows up and takes a while: 
-* Check that GameGuard is working properly. The "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting can help with this. 
 * Try step 2 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting, reset Winsock TCP Stack.
 * Try step 3 of the [error 249](#ships-show-as-unknown-and--or-error-249) troubleshooting, adjust your MTU.
 

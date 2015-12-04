@@ -23,7 +23,7 @@ Always remember to disable your antivirus or add the 'pso2_bin' folder as an exc
 * MSI Afterburner - Make sure you disable the On-Screen Display (OSD) and close the Application before playing.
 
 ## Client Setup and Connection Troubleshooting
-### GameGuard asks for error report or any NP Error
+### GameGuard displays an NP#### error when launching
 This error frequently happens when GameGuard freaks out, which a lot of things can cause because of the way the proxy DLL works. Here are some general troubleshooting steps:
 
 1. Delete the "Plugins" folder and "pso2h.dll" from "pso2_bin". This will cause the Tweaker to download the latest injector when opened. Make sure that the "PSO2Proxy" plugin is enabled in the Tweaker before starting the game. If you do not see this plugin then your Antivirus may have deleted it.

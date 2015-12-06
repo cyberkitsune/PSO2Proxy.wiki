@@ -13,14 +13,14 @@ If you have followed the steps for your specific issue and have been unable to f
 ### Incompatible Applications
 Always remember to disable your antivirus or add the 'pso2_bin' folder as an exception while troubleshooting any issue. We are aware of a few applications that are known to be incompatible with the proxy on the client-side, these are:
 * AVG Antivirus - Known to cause Gameguard errors. Try adding the entire PSO2 folder to exceptions, or disable AVG while playing.
-* Avira Antivirus - Known to block hosts file modifications. This can be disabled in the options menu.
+* Avira Antivirus - Known to block hosts file modifications. The option "Protect Windows hosts file from changes" can be disabled in Extras > Configuration > General > Security.
 * Webroot Antivirus - Blocks hosts file modifications. The option "Prevent any program from modifying the HOSTS file" can be disabled in Settings > Shields.
 * Kaspersky Antivirus - Known to block hosts file modifications. Exiting the Application then modifying the hosts file should fix this. Remember to start the Application after.
 * Panda Antivirus - Causes GameGuard issues (NP0/NP1002). Adding the 'pso2_bin' folder to exceptions should fix this.
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
 * Tunngle - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
-* MSI Afterburner - Make sure you disable the On-Screen Display (OSD) and close the Application before playing.
+* SweetFX - Directly trying to inject SweetFX may cause an error. Use a program like RadeonPro to do this instead.
 
 ## Client Setup and Connection Troubleshooting
 ### GameGuard displays an NP#### error when launching
@@ -34,7 +34,7 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 
 4. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
 
-### Ships show as 'Unknown' and / or Error 249
+### Ships show as 'Unknown', Error 249, or Tweaker reports connection test failed
 This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working or you are using a VPN program (e.g. Softether) which is causing connection issues. Here are some steps you can take to troubleshoot:
 
 1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.

@@ -1,5 +1,6 @@
 ## SEGA's keys
 When connecting to the PSO2 servers, PSO2 normally encrypts it's packets with SEGA's RSA public key. To use a proxy, you provide your own public key and inject it into the client so the proxy can decrypt it. In order for the proxy to re-encrypt the packets when it sends it on to SEGA's server, the proxy needs one of the 4 keys used to encrypt packets installed on it.
+#Notice: As of episode 4, none of the methods below work. Please contact us on [IRC](https://github.com/cyberkitsune/PSO2Proxy/wiki/Troubleshooting#irc-support) to obtain the latest `SEGAKey.blob` file.
 ## Dumping SEGA's RSA pubkeys from the Client
 In order to do this, you need to have the latest version of PSO2.
 

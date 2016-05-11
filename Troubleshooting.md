@@ -20,7 +20,6 @@ Always remember to disable your antivirus or add the 'pso2_bin' folder as an exc
 * Dolby Axon - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
 * Certain Razer Applications - Some Razer applications come with a DLL that interferes with the proxy DLL. Try disabling, closing, or uninstalling these applications.
 * Tunngle - Causes a timeout when attempting to connect. Close or uninstall this application before playing.
-* SweetFX - Directly trying to inject SweetFX may cause an error. Use a program like RadeonPro to do this instead.
 
 ## Client Setup and Connection Troubleshooting
 ### GameGuard displays an NP#### error when launching
@@ -32,12 +31,12 @@ This error frequently happens when GameGuard freaks out, which a lot of things c
 
 3. Try to use the "Fix GameGuard Errors" option in PSO2Tweaker under troubleshooting or follow this [/r/pso2 wiki guide](http://www.reddit.com/r/PSO2/wiki/gameguard).
 
-4. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using your preferred method.
+4. Try launching PSO2 without the proxy configured. An outdated version of PSO2 or corrupted game files could cause an incompatibility with the proxy DLL trying to inject for the wrong version. If this works, then check all files using the old method from within PSO2 Tweaker Orb Menu.
 
 ### Ships show as 'Unknown', Error 249, or Tweaker reports connection test failed
 This error happens when PSO2 can't connect to any ship to query it. Usually this means the hosts file isn't working or you are using a VPN program (e.g. Softether) which is causing connection issues. Here are some steps you can take to troubleshoot:
 
-1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, and run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
+1. In command prompt, run `ping cloud02.cyberkitsune.net`, then `ping gs001.pso2gs.net` and check the results. If both servers ping back, then continue to troubleshooting step 2. If only the first address pings back, double check your hosts file has been modified, run `ipconfig /flushdns` in command prompt and try pinging again. If neither address pings back you have connectivity issues to the proxy server.
 
 2. Reset the winsock TCP stack as sometimes that may causes issues. First, create a system restore point just in case anything goes wrong. Then, open command prompt as administrator and run `netsh winsock reset catalog` and `netsh int ip reset reset.log` and then restart your computer.
 

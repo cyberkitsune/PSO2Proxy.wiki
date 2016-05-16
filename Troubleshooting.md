@@ -61,4 +61,17 @@ If the error happens after "Authenticating SEGA ID" shows up and takes a while:
 ### `exceptions.UnicodeEncodeError: 'ascii' codec can't encode characters in position...`
 `UnicodeEncodeError` usually occurs when your Server or SSH client/terminal does not have UTF-8 support. See [here](https://github.com/cyberkitsune/PSO2Proxy#change-system-locale) to change your locale on a Debian based system, or [here](http://thegreyblog.blogspot.co.uk/2009/08/configuring-putty-to-use-utf-8.html) for PuTTY configuration.
 
+### ImportError: cannot import name PKCS1_v1_5
+The python-crypto package on this Ubuntu release is a lower version than what is needed and thus the required module PKCS1_v1_5.py is missing. It'll have to be grabbed manually as follows:
+
+'cd /opt'
+'sudo apt-get install python-dev build-essential'
+'git clone https://github.com/dlitz/pycrypto.git'
+'cd pycrypto'
+'git checkout v2.6.1'
+'./configure'
+'python setup.py build'
+'sudo python setup.py install'
+
+
 To Do

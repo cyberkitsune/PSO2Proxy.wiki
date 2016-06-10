@@ -23,9 +23,9 @@
 
 `!globalmsg <Message>` - Sends a proxy system message to all users connected.
 
-`!kick <id/sid> <value>` - Kicks the user with player id or SEGA id of `<value>` specified by the second argument.
+`!kick <value>` - Kicks the user with player id of `<value>` specified by the second argument. You can only kick player IDs that are currently online.
 
-`!ban <id/sid> <value>` - Kicks and bans the user with player id or SEGA id of `<value>` specified by the second argument. You can only ban player IDs that are currently online.
+`!ban <pid/segaid> <value>` - Kicks and bans the user with player id or SEGA id of `<value>` specified by the second argument. You can only ban player IDs that are currently online.
 
 `!listbans` - Displays the list of banned users.
 
@@ -46,7 +46,7 @@ Including the In-game commands, there are also some commands that can only be us
 
 `reloadloginmessage` - This will reload the `loginmessage.config.yml` file if you have made changes.
 
-`irc <command>` - This command allows you to control the IRC bot for GlobalChat. Usage examples:
+`irc <command>` - This command allows you to control the IRC bot for Global Chat. Usage examples:
 * `irc JOIN #pso2proxygchat`
 * `irc PRIVMSG #pso2proxygchat :Test`
 * `irc PART #pso2proxygchat`

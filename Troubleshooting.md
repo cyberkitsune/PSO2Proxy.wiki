@@ -7,8 +7,8 @@ This Wiki page has troubleshooting instructions for both [Client](#client-setup-
 
 ### IRC Support
 If you have followed the steps for your specific issue and have been unable to fix it then please join our IRC Support Room using:
-* The [Mibbit Web Client](http://widget.mibbit.com/?server=irc.rustedlogic.net&channel=%23PSO2Proxypublic), or
-* A Native IRC Client; Server/Host: "irc.rustedlogic.net", Channel: "#pso2proxypublic"
+* The [Mibbit Web Client](http://widget.mibbit.com/?server=irc.badnik.zone&channel=%23PSO2Proxypublic), or
+* A Native IRC Client; Server/Host: "irc.badnik.zone", Channel: "#pso2proxypublic"
 
 ### Incompatible Applications
 Always remember to disable your antivirus or add the 'pso2_bin' folder as an exception while troubleshooting any issue. We are aware of a few applications that are known to be incompatible with the proxy on the client-side, these are:
